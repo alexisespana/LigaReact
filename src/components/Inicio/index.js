@@ -1,0 +1,5 @@
+export * from "./PortadaResultados/PortadaResultados"
+export * from "./Noticias/Portada"
+export * from "./PosicionesTablaPos/PortadaPosicionesTabla"
+export * from "./PortadaTablaGoleadores/PortadaTablaGoleadores"
+export * from "./JugadorSemana/JugadorSemana"
